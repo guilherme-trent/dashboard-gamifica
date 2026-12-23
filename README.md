@@ -1,11 +1,15 @@
 # Gamifica · Dashboard Educacional
 
+**O registro oficial de mais de 22 mil atendimentos na educação pública do DF.**
+
+![Visão geral com indicadores, volume por trilha e mapa de atendimentos por região](telas/01-visao-geral.webp)
+
 > **Vitrine do projeto.** O código é privado porque o sistema guarda dados de alunos, muitos deles menores de idade. Aqui estão o problema, a solução, as decisões de arquitetura e os resultados.
 
 *English summary: the official enrollment and attendance system of Gamifica, a public tech-education program in Brasília (DF). It has more than 22,000 recorded sessions, AI reading of handwritten attendance lists with CPF checksum validation, permissions enforced in the database (RLS), and 53 automated tests.*
 
 ## O problema
-O Gamifica leva cursos de programação, jogos, design e marketing a escolas públicas do DF, com laboratórios móveis em 7 trilhas. A operação precisava de um registro único de inscrições e atendimentos, alimentado por listas de presença em papel e planilhas, e de números confiáveis para a prestação de contas. Também precisava proteger os dados dos alunos.
+O Gamifica levou cursos de programação, jogos, design e marketing a escolas públicas do DF, com laboratórios móveis em 7 trilhas. A operação precisava de um registro único de inscrições e atendimentos, alimentado por listas de presença em papel e planilhas, e de números confiáveis para a prestação de contas. Também precisava proteger os dados dos alunos.
 
 ## A solução
 Uma plataforma web que virou o **registro oficial** de inscrições e atendimentos do projeto:
@@ -16,14 +20,11 @@ Uma plataforma web que virou o **registro oficial** de inscrições e atendiment
 - **Revisão e aprovação**: o que a equipe envia fica "em revisão" e só conta nos indicadores depois da aprovação de um administrador.
 - **Prestação de contas**: exportação para planilhas e relatórios, e uma visão pública só com totais por região.
 
-
 ## Telas
 > Telas reais do sistema com **dados fictícios**: nomes, locais e CPFs inventados.
 
 ### Visão geral
 Os indicadores em tempo real: alunos, atendimentos e o avanço da meta do contrato, o volume por trilha e o mapa de atendimentos por região. O aviso no topo mostra o que a equipe enviou e ainda espera revisão.
-
-![Visão geral com indicadores, volume por trilha e mapa de atendimentos por região](telas/01-visao-geral.webp)
 
 ### Alunos
 Busca por nome ou CPF e as 7 trilhas de cada aluno num relance. Os filtros (região, local, turma e situação nas trilhas) ficam no link: dá para compartilhar uma lista já filtrada.
@@ -64,8 +65,8 @@ Cada pessoa tem um papel (administrador, equipe ou sem acesso), e as permissões
 </p>
 
 ## Resultados
-- **Mais de 22 mil atendimentos** registrados.
-- Usada pela equipe no dia a dia para consultar e cadastrar inscrições.
+- **Mais de 22 mil atendimentos** registrados em 2026, para mais de **10 mil alunos**.
+- Adotada pelo instituto como registro oficial e usada pela equipe para consultar e cadastrar inscrições.
 - **53 testes automatizados**, incluindo os do próprio banco de dados.
 
 ## Arquitetura
@@ -92,4 +93,10 @@ flowchart LR
 React · TypeScript · Vite · Tailwind CSS · TanStack Query · Zod · Supabase / PostgreSQL (RLS) · Vercel (serverless) · API da Anthropic (Claude Haiku) · Vitest
 
 ## Meu papel
-Projeto de iniciativa própria: idealizei, arquitetei e desenvolvi a plataforma, e sou o administrador (reviso e aprovo o que a equipe envia).
+Projeto de iniciativa própria, criado enquanto eu coordenava o Gamifica (dez/2025 a dez/2026). Idealizei, arquitetei e desenvolvi a plataforma, e fui o administrador: revisei e aprovei o que a equipe enviava.
+
+---
+
+[Portfólio](https://guilhermetrent.com.br) · [LinkedIn](https://www.linkedin.com/in/guilhermetrent/) · [Outros projetos](https://github.com/guilherme-trent)
+
+<sub>© 2026 Guilherme Trent. Textos, telas e design não podem ser reutilizados sem autorização.</sub>
